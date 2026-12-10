@@ -1,10 +1,9 @@
 {
   "name": "CICD | REC-01 | Test",
   "description": "",
-  "version": 11,
+  "version": 12,
   "private": true,
   "concurrency": 1,
-  "version_comment": "Package_id: 135034 | \nreq_id: c79e1b67-4147-4347-8903-5a07002f5d69 |\nrel= |",
   "code": {
     "number": 0,
     "provider": "clock",
@@ -180,16 +179,6 @@
         ],
         "comment": "Comment 4",
         "uuid": "28118340-77de-4566-a500-1005ea71d04b"
-      },
-      {
-        "number": 5,
-        "provider": "google_drive",
-        "name": "search_file_or_folder",
-        "as": "411c4cba",
-        "keyword": "action",
-        "input": {
-        },
-        "uuid": "951916b2-9bb0-42ab-abab-0500577a54da"
       }
     ],
     "comment": "comment 1",
@@ -205,12 +194,6 @@
     {
       "keyword": "application",
       "provider": "logger",
-      "skip_validation": false,
-      "account_id": null
-    },
-    {
-      "keyword": "application",
-      "provider": "google_drive",
       "skip_validation": false,
       "account_id": null
     },
