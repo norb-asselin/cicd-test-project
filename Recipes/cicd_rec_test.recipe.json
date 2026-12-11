@@ -1,10 +1,9 @@
 {
   "name": "[CICD] REC | Test",
-  "description": "",
-  "version": 5,
+  "version": 2,
   "private": true,
   "concurrency": 1,
-  "version_comment": "Package_id: 2314117 | \nreq_id: 7f4a5009-906e-4558-a533-f9b5d5bec4bb |\nrel= |",
+  "version_comment": "Package_id: 137644 | \nreq_id: 9b6d4622-7c4a-44c4-b05c-df1676855cb1 |\nrel= |",
   "code": {
     "number": 0,
     "provider": "clock",
@@ -105,31 +104,6 @@
           }
         ],
         "uuid": "4f42f6b3-a94a-4156-aa3d-75829cb4c689"
-      },
-      {
-        "number": 3,
-        "provider": "logger",
-        "name": "log_message",
-        "as": "22c849b3",
-        "keyword": "action",
-        "input": {
-          "user_logs_enabled": "false",
-          "message": "another message"
-        },
-        "extended_input_schema": [
-          {
-            "control_type": "switch",
-            "default": false,
-            "disable_formula": true,
-            "extends_schema": true,
-            "hint": "Send a copy of the message to Workato logs.\n<a href=\"https://docs.workato.com/features/logging-service.html\" target=\"_blank\" class=\"ng-scope\">\n  Learn more\n</a>\n",
-            "label": "Send to Workato log service",
-            "name": "user_logs_enabled",
-            "optional": true,
-            "type": "string"
-          }
-        ],
-        "uuid": "28118340-77de-4566-a500-1005ea71d04b"
       }
     ],
     "uuid": "77970cfd-dbe7-4752-845d-c3ed9875089a"
